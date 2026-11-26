@@ -21,6 +21,7 @@
 | [0189-rotate-array](https://github.com/KunjMaheshwari/LeetCode/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/KunjMaheshwari/LeetCode/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/KunjMaheshwari/LeetCode/tree/master/0283-move-zeroes) |
+| [0704-binary-search](https://github.com/KunjMaheshwari/LeetCode/tree/master/0704-binary-search) |
 | [0904-fruit-into-baskets](https://github.com/KunjMaheshwari/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/KunjMaheshwari/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/KunjMaheshwari/LeetCode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -68,6 +69,7 @@
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/KunjMaheshwari/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/KunjMaheshwari/LeetCode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0704-binary-search](https://github.com/KunjMaheshwari/LeetCode/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/KunjMaheshwari/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/KunjMaheshwari/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/KunjMaheshwari/LeetCode/tree/master/2333-minimum-sum-of-squared-difference) |
