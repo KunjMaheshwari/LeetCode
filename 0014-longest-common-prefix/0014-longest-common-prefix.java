@@ -1,19 +1,19 @@
-import java.util.Arrays;
-
 class Solution {
     public String longestCommonPrefix(String[] strs) {
-        // Assume non-empty array from typical problem constraints
-        String prefix = strs[0];
+        StringBuilder sb = new StringBuilder();
 
-        // Compare prefix iteratively across all words in array
-        for (int i = 1; i <= strs.length; i++) {
-            while (strs[i].indexOf(prefix) != 0) {
-                prefix = prefix.substring(0, prefix.length() - 1);
-                if (prefix.isEmpty()) {
-                    return "";
-                }
+        Arrays.sort(strs);
+
+        String str1 = strs[0];
+        String str2 = strs[strs.length-1];
+
+        for(int i=0;i<Math.min(str1.length(),str2.length());i++){
+            if(str1.charAt(i) != str2.charAt(i)){
+                return sb.toString();
+            }else{
+                sb.append(str1.charAt(i));
             }
         }
-        return prefix;
-    }   
+        return sb.toString();
+    }
 }
